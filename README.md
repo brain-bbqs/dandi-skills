@@ -54,6 +54,15 @@ Run it with `--help` for the full list of commands.
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
 where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 
+### Claude app
+
+In the Claude app (web, desktop, or Cowork), go to
+[claude.ai/customize/plugins](https://claude.ai/customize/plugins), select
+**Add > Add marketplace**, and enter `dandi/dandi-skills`. Then select the
+`dandi-skills` plugin and **Add**. It also loads in new Claude Code sessions where you
+are signed in with that account, including Claude Code on the web. If the skill is not
+there yet in a terminal session, run `/reload-plugins`.
+
 ### Agent Package Manager (APM)
 
 [APM](https://microsoft.github.io/apm/) installs the skill for any compatible AI agent
