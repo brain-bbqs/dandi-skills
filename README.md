@@ -54,7 +54,7 @@ Run it with `--help` for the full list of commands.
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
 where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 
-### APM
+### Agent Package Manager (APM)
 
 [APM](https://microsoft.github.io/apm/) installs the skill for Claude Code and for
 other agents, and records which version of it a project uses.
