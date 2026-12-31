@@ -56,8 +56,8 @@ where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 
 ### Agent Package Manager (APM)
 
-[APM](https://microsoft.github.io/apm/) installs the skill for Claude Code and for
-other agents, and records which version of it a project uses.
+[APM](https://microsoft.github.io/apm/) installs the skill for any compatible AI agent
+and records which versions and dependencies a project uses.
 [Install APM](https://microsoft.github.io/apm/getting-started/installation/) first,
 for example with `pip install apm-cli`. Then run this in the project's directory:
 
