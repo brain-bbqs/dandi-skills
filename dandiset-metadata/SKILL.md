@@ -7,11 +7,7 @@ description: >
   concepts), keywords, license, and ethics approval. Use after uploading data to DANDI,
   when preparing a dandiset for publication, or when asked to review, complete, or fix
   dandiset metadata. Every identifier comes from a live lookup, never from memory.
-license: Apache-2.0
 compatibility: Needs network access and Python 3.10+ with requests and dandischema (or uv, which installs them).
-metadata:
-  author: DANDI Archive
-  version: "0.1.0"
 ---
 
 # Dandiset Metadata

@@ -1,0 +1,6 @@
+name: dandiset-metadata
+version: "0.1.0"
+description: "Fill in or improve the metadata of a dandiset on the DANDI Archive"
+author: Ben Dichter
+license: Apache-2.0
+type: skill
