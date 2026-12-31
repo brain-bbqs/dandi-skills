@@ -14,9 +14,9 @@ version of every skill. A tag is never moved, so if another pull request has rel
 your version in the meantime, raise it again before you merge. Otherwise people who
 install by version do not get your change.
 
-To check the packages by installing them with APM:
+To check the packages by installing them with APM, use [tox](https://tox.wiki/) and
+Python 3.12:
 
 ```bash
-pip install -r tests/apm/requirements.txt
-pytest tests/apm
+tox -e apm
 ```
