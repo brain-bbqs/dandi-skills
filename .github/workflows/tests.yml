@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: "23 6 * * 1"  # for new vulnerabilities
 
 jobs:
   offline:
@@ -16,12 +18,16 @@ jobs:
       - run: pip install requests dandischema pytest
       - run: pytest dandiset-metadata/tests -q
 
-  apm:
+  checks:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: [apm, security-static, security-deps]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install tox==4.64.1
-      - run: tox -e apm
+      - run: tox -e ${{ matrix.environment }}

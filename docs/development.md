@@ -14,12 +14,20 @@ version of every skill. A tag is never moved, so if another pull request has rel
 your version in the meantime, raise it again before you merge. Otherwise people who
 install by version do not get your change.
 
-To check the packages by installing them with APM, use [tox](https://tox.wiki/) and
-Python 3.12:
+Every pull request runs these checks, which you can run yourself with
+[tox](https://tox.wiki/) and Python 3.12:
 
 ```bash
-tox -e apm
+tox -e apm,security-static,security-deps
 ```
+
+- `apm` checks each `apm.yml`, and that APM can install the skills.
+- `security-static` runs
+  [Cisco's skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) on what is
+  committed, for prompt injection, data exfiltration, and unsafe commands. It also stops
+  at every new or changed network request in a script. Review the request, then list it in
+  [ci/check_scan.py](../ci/check_scan.py).
+- `security-deps` looks for known vulnerabilities in the packages that the checks install.
 
 `tox -e security-llm` has Claude review each skill for security problems, read-only, with
 the [script](https://github.com/con/skills/blob/master/ci/security_review.py) and
