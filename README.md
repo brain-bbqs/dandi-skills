@@ -71,20 +71,11 @@ apm install dandi/dandi-skills/dandiset-metadata --target agent-skills  # For ot
 This puts the skill in `.claude/skills/` or `.agents/skills/`, respectively.
 To install for all of your projects, add `--global`.
 
-To choose a version, add it to the name:
-`dandi/dandi-skills/dandiset-metadata#0.1.0`. In `apm.yml`, the same dependency is
-`{git: dandi/dandi-skills, path: dandiset-metadata, ref: 0.1.0}`. The `ref` can also
-be a range such as `^0.1.0` or a full commit SHA.
-
 ### Other Agents
 
 Copy or symlink the `dandiset-metadata` folder into the agent's skills directory
 (for example `~/.claude/skills/`, `.agents/skills/`, or wherever your agent looks),
 or point the agent at `dandiset-metadata/SKILL.md` directly.
-
-## Development
-
-See [docs/development.md](docs/development.md).
 
 ## License
 
