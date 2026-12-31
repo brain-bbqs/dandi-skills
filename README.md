@@ -58,16 +58,17 @@ where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 ### APM
 
 [APM](https://microsoft.github.io/apm/) installs the skill for Claude Code and for
-other agents, and records which version of it a project uses. In the project's
-directory:
+other agents, and records which version of it a project uses.
+[Install APM](https://microsoft.github.io/apm/getting-started/installation/) first,
+for example with `pip install apm-cli`. Then run this in the project's directory:
 
 ```bash
 apm install dandi/dandi-skills/dandiset-metadata --target claude
 ```
 
 This puts the skill in `.claude/skills/`. For agents that read `.agents/skills/`,
-such as Codex, use `--target agent-skills`. To install for all of your projects, add
-`--global`.
+such as Codex, use `--target agent-skills`, and for both,
+`--target claude,agent-skills`. To install for all of your projects, add `--global`.
 
 To choose a version, add it to the name:
 `dandi/dandi-skills/dandiset-metadata#0.1.0`. In `apm.yml`, the same dependency is
@@ -90,7 +91,11 @@ clarification.
 
 Merging a new version to `main` releases it. The
 [tag-skills](.github/workflows/tag-skills.yml) workflow creates the tag that APM looks
-for, `<skill>--v<version>`, so do not create these tags by hand.
+for, `<skill>--v<version>`, so do not create these tags by hand. Do not tag the
+repository as a whole either (`v0.1.0` or `0.1.0`), because APM would take that for a
+version of every skill. A tag is never moved, so if another pull request has released
+your version in the meantime, raise it again before you merge. Otherwise people who
+install by version do not get your change.
 
 To check the packages by installing them with APM:
 
