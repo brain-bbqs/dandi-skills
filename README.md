@@ -76,7 +76,3 @@ To install for all of your projects, add `--global`.
 Copy or symlink the `dandiset-metadata` folder into the agent's skills directory
 (for example `~/.claude/skills/`, `.agents/skills/`, or wherever your agent looks),
 or point the agent at `dandiset-metadata/SKILL.md` directly.
-
-## License
-
-Apache 2.0
