@@ -49,7 +49,7 @@ Run it with `--help` for the full list of commands.
 
 ```
 /plugin marketplace add dandi/dandi-skills
-/plugin install dandi-skills@dandi-skills
+/plugin install dandi-skills
 ```
 
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
