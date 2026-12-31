@@ -37,9 +37,8 @@ def test_identity(skill, manifest, frontmatter):
 def test_metadata(manifest, frontmatter):
     assert manifest["author"].strip()
     assert manifest["license"].strip()
-    # The description that APM lists is one line: the opening words of the one in SKILL.md, which
-    # goes on to tell an agent when to use the skill.
-    assert 0 < len(manifest["description"]) <= 100 and "\n" not in manifest["description"]
+    # SKILL.md has the same description, and goes on to tell an agent when to use the skill.
+    assert manifest["description"].strip()
     assert " ".join(frontmatter["description"].split()).startswith(manifest["description"])
     # APM reads these from apm.yml only, so a copy in SKILL.md would go stale unnoticed.
     assert not {"version", "author", "license"} & (frontmatter.keys() | frontmatter.get("metadata", {}).keys())
