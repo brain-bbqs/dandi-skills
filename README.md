@@ -66,8 +66,9 @@ apm install dandi/dandi-skills/dandiset-metadata --target claude
 ```
 
 This puts the skill in `.claude/skills/`. For agents that read `.agents/skills/`,
-such as Codex, use `--target agent-skills`, and for both,
-`--target claude,agent-skills`. To install for all of your projects, add `--global`.
+such as Codex, use `--target agent-skills`. If you use both, pass
+`--target claude,agent-skills` from the first install on. To install for all of your
+projects, add `--global`.
 
 To choose a version, add it to the name:
 `dandi/dandi-skills/dandiset-metadata#0.1.0`. In `apm.yml`, the same dependency is
