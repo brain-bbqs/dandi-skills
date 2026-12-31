@@ -52,10 +52,6 @@ Run it with `--help` for the full list of commands.
 /plugin install dandi-skills@dandi-skills
 ```
 
-The `dandi-skills` plugin holds every skill in this repository. If you installed the earlier
-`dandiset-metadata` plugin, run `/plugin marketplace update dandi-skills`, then the install
-command above, and start a new session.
-
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
 where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 
