@@ -85,7 +85,3 @@ or point the agent at `dandiset-metadata/SKILL.md` directly.
 ## Development
 
 See [docs/development.md](docs/development.md).
-
-## License
-
-Apache 2.0
