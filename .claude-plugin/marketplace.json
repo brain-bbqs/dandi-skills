@@ -15,7 +15,7 @@
   "plugins": [
     {
       "name": "dandi-skills",
-      "description": "Skills for working with the DANDI Archive: populate or improve dandiset metadata, with every identifier taken from a live lookup (dandiset-metadata).",
+      "description": "Skills for working with the DANDI Archive, such as populating or improving Dandiset metadata.",
       "source": "./",
       "version": "0.1.0",
       "strict": false,
