@@ -48,8 +48,7 @@ Run it with `--help` for the full list of commands.
 ### Claude Code
 
 ```
-/plugin marketplace add dandi/dandi-skills
-/plugin install dandiset-metadata@dandi-skills
+/plugin install dandi-skills --marketplace dandi/dandi-skills
 ```
 
 The skill is also listed in the [CatalystNeuro marketplace](https://github.com/catalystneuro/claude-skills),
