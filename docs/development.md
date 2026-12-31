@@ -20,3 +20,12 @@ Python 3.12:
 ```bash
 tox -e apm
 ```
+
+`tox -e security-llm` has Claude review each skill for security problems, read-only, with
+the [script](https://github.com/con/skills/blob/master/ci/security_review.py) and
+[prompt](https://github.com/con/skills/blob/master/skills/skill-security-review/SKILL.md)
+of con/skills, at the commit that [tox.ini](../tox.ini) names. It needs Claude Code and
+`ANTHROPIC_API_KEY`, so CI does not run it. For a change from outside the project, run it
+from a checkout of `main` on the skill in the pull request's checkout, so that the change
+cannot alter the review or read the key:
+`tox -e security-llm -- /path/to/pr/dandiset-metadata`.
