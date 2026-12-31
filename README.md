@@ -59,18 +59,17 @@ where the `nwb-convert` skill uses it after uploading a conversion to DANDI.
 [APM](https://microsoft.github.io/apm/) installs the skill for any compatible AI agent
 and records which versions and dependencies a project uses.
 [Install APM](https://microsoft.github.io/apm/getting-started/installation/) first,
-for example with `pip install apm-cli`. Then run one of these in the project's
-directory:
+for example with `pip install apm-cli`.
+
+Then run the appropriate command from the project's directory:
 
 ```bash
 apm install dandi/dandi-skills/dandiset-metadata --target claude  # For local Claude Code
 apm install dandi/dandi-skills/dandiset-metadata --target agent-skills  # For others
 ```
 
-The first puts the skill in `.claude/skills/`, and the second in `.agents/skills/`,
-which Codex and other agents read. If you need both, do not run one after the other:
-pass `--target claude,agent-skills` from the first install on. To install for all of
-your projects, add `--global`.
+This puts the skill in `.claude/skills/` or `.agents/skills/`, respectively.
+To install for all of your projects, add `--global`.
 
 To choose a version, add it to the name:
 `dandi/dandi-skills/dandiset-metadata#0.1.0`. In `apm.yml`, the same dependency is
